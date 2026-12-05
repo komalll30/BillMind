@@ -31,3 +31,6 @@ td small { display:block; color:var(--muted); } td.income { color:var(--green); 
 .chat { display:grid; gap:.6rem; margin:1rem 0; } .chat p { margin:0; padding:.7rem 1rem; border-radius:12px; max-width:75ch; } .chat .you { background:var(--blue); color:#fff; justify-self:end; } .chat .bm { background:var(--paper); border:1px solid var(--line); }
 .empty { max-width:46ch; margin:4rem auto; text-align:center; } .empty button { margin:.3rem; }
 @media (max-width:760px) { .shell { grid-template-columns:1fr; } .side { flex-direction:row; overflow-x:auto; padding:.6rem; } .side h1 { display:none; } .side button { white-space:nowrap; } main { padding:1rem; } .stats { grid-template-columns:repeat(2,1fr); } }
+
+/* Improve keyboard accessibility */
+button:focus-visible { outline: 2px solid #4f46e5; outline-offset: 3px; }
